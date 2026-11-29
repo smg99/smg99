@@ -52,21 +52,15 @@ Full list + context → **[ui-showcase](https://github.com/smg99/ui-showcase)** 
 ## Public projects (original work only)
 
 <!-- PUBLIC_PROJECTS_START -->
-This table lists **original, non-fork** public repositories. Forks and empty stubs are excluded.
+Selected original projects focused on frontend performance, interactive applications, and reusable tooling.
 
-| Project | Description | Last updated |
-|---|---|---|
-| [frontend-performance-lab](https://github.com/smg99/frontend-performance-lab) | AI-powered frontend performance platform featuring static analysis, Browser API knowledge graph, MCP server, interactive experiments and production recipes. | 2026-11-28 |
-| [engineering-ai-playbook](https://github.com/smg99/engineering-ai-playbook) | AI-Assisted SDLC Playbook — free, tool-agnostic AI software development lifecycle prompts from vague requirements to verified release. | 2026-11-08 |
-| [ticket-flow](https://github.com/smg99/ticket-flow) | A repeatable, high-discipline workflow pattern for Cursor agents: fetches issues, branches, implements, adds tests, runs human confirmation gates, commits, PRs, and notifies chat. | 2026-11-08 |
-| [rhino-deals-media](https://github.com/smg99/rhino-deals-media) | Auto-hosted product JPEGs for Rhino Deals IG API (written by publish_ig.py). No secrets. | 2026-10-25 |
-| [fde-lab](https://github.com/smg99/fde-lab) | Open-source Forward Deployed Engineering lab for building, deploying, and demonstrating production-style AI solutions to real customer problems. | 2026-10-25 |
-| [smg99.github.io](https://github.com/smg99/smg99.github.io) | Portfolio — Frontend Architect / Design Engineer. Live hospitality UI, products, and engineering work. | 2026-10-01 |
-| [ui-showcase](https://github.com/smg99/ui-showcase) | Curated live UI demos — hospitality and marketing sites clients can click through. | 2026-10-25 |
-| [compute-worker](https://github.com/smg99/compute-worker) | Reusable local execution infrastructure for products that need authorized, policy-controlled local compute. | 2026-09-20 |
-| [shopify-ai-engineering-playbook](https://github.com/smg99/shopify-ai-engineering-playbook) | A reusable AI engineering playbook and lightweight agent harness for building, validating, and shipping Shopify apps with minimal complexity, cost, and repeated mistakes. | 2026-08-24 |
-| [bhavnagar-3d-digital](https://github.com/smg99/bhavnagar-3d-digital) | Interactive 3D digital twin of Bhavnagar, Gujarat, with city-scale buildings, planning tools, traffic, flood simulation, and live data. | 2026-08-23 |
-| [vue-detect-browser](https://github.com/smg99/vue-detect-browser) | Plugin for Vue3 that detects browser name, version, and user-agent | 2026-08-23 |
+| Project | What it demonstrates |
+| --- | --- |
+| [frontend-performance-lab](https://github.com/smg99/frontend-performance-lab) | Frontend performance tooling with static analysis, interactive experiments, and an MCP server. |
+| [bhavnagar-3d-digital](https://github.com/smg99/bhavnagar-3d-digital) | Interactive city digital twin built with React, TypeScript, and Three.js, with planning tools and traffic and flood simulations. |
+| [vue-detect-browser](https://github.com/smg99/vue-detect-browser) | Reusable Vue 3 plugin for detecting browser name, version, and user agent. |
+
+[Browse all public repositories](https://github.com/smg99?tab=repositories&type=source)
 <!-- PUBLIC_PROJECTS_END -->
 
 ---
