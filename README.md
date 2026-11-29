@@ -1,4 +1,4 @@
-<img src="assets/profile-orbit.svg" alt="The Calm Engineer. Frontend engineering and open source." width="900" />
+<img src="assets/profile-frontend.svg" alt="The Calm Engineer. Frontend engineering and open source." width="900" />
 
 # Sumit G
 
