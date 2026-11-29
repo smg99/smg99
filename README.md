@@ -1,22 +1,16 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/smg99/smg99/main/assets/profile-orbit.svg" alt="The Calm Engineer — Build. Learn. Ship again." width="900" />
+<img src="assets/profile-orbit.svg" alt="The Calm Engineer. Frontend engineering and open source." width="900" />
 
 # Sumit G
 
-**Frontend Architect · Design Engineer · The Calm Engineer**
+**Frontend Architect & Design Engineer**
 
-I design and ship **production UI** — hospitality & marketing sites, product interfaces, and frontend platforms — with React, Vue, TypeScript, and careful motion.
+I build interfaces and frontend tools with React, Vue, and TypeScript. My merged open source contributions include TypeScript compiler fixes, React documentation, and Storybook tooling.
 
-[Portfolio](https://smg99.vercel.app/) · [UI work (live)](https://smg99.vercel.app/websites.html) · [UI showcase](https://github.com/smg99/ui-showcase) · [X / @thecalmengineer](https://x.com/thecalmengineer)
-
-</div>
-
----
+[Portfolio](https://smg99.vercel.app/) · [Contributions](CONTRIBUTIONS.md) · [Contact on X](https://x.com/thecalmengineer)
 
 ## Open source contributions
 
-My merged contributions include compiler fixes, React documentation, component tooling, and JavaScript template runtime improvements.
+Selected merged contributions to the tools I work with.
 
 | Project | Contribution | Merged PRs |
 | --- | --- | --- |
@@ -25,59 +19,49 @@ My merged contributions include compiler fixes, React documentation, component t
 | **Storybook** | Fixed nested React `act()` wrappers and preserved TypeScript JSDoc tags in component manifests. | [#36754](https://github.com/storybookjs/storybook/pull/36754), [#36857](https://github.com/storybookjs/storybook/pull/36857) |
 | **Hugging Face JavaScript** | Enabled Jinja string iteration by Unicode code point, including emoji. | [#2910](https://github.com/huggingface/huggingface.js/pull/2910) |
 
-[Browse my merged contributions to external repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asmg99+-user%3Asmg99&type=pullrequests)
+<details>
+<summary>Recently merged pull requests (latest 10)</summary>
 
----
+<!-- RECENT_MERGES_START -->
+| Project | Merged contribution | Date (UTC) |
+| --- | --- | --- |
+| huggingface/huggingface.js | [fix(jinja): reject division by zero (#2909)](https://github.com/huggingface/huggingface.js/pull/2909) | 2026-11-26 |
+| huggingface/huggingface.js | [🐛 tasks: select exact GGUF filenames in Ollama snippets (#2933)](https://github.com/huggingface/huggingface.js/pull/2933) | 2026-11-25 |
+| huggingface/huggingface.js | [fix(jinja): iterate strings by Unicode code point (#2910)](https://github.com/huggingface/huggingface.js/pull/2910) | 2026-11-24 |
+| huggingface/huggingface.js | [fix(jinja): recognize mappings in the iterable test (#2891)](https://github.com/huggingface/huggingface.js/pull/2891) | 2026-11-23 |
+| huggingface/huggingface.js | [fix(jinja): reject slices with a zero step (#2890)](https://github.com/huggingface/huggingface.js/pull/2890) | 2026-11-23 |
+| microsoft/TypeScript | [Fix enum crash when namespace and enum share a name (#64743)](https://github.com/microsoft/TypeScript/pull/64743) | 2026-11-20 |
+| reactjs/react.dev | [Add missing docs for requestFormReset API (#8576)](https://github.com/reactjs/react.dev/pull/8576) | 2026-11-11 |
+| reactjs/react.dev | [Clarify ref callback cleanup behavior in common ref docs (#8579)](https://github.com/reactjs/react.dev/pull/8579) | 2026-11-08 |
+| storybookjs/storybook | [React: Make nested user-event act wrappers re-entrant (#36754)](https://github.com/storybookjs/storybook/pull/36754) | 2026-11-06 |
+| storybookjs/storybook | [React: Keep react-docgen-typescript JSDoc tags in the components manifest (#36857)](https://github.com/storybookjs/storybook/pull/36857) | 2026-10-21 |
 
-## UI clients can click
+[Full contribution history](CONTRIBUTIONS.md) · Updated daily from GitHub.
+<!-- RECENT_MERGES_END -->
 
-Hospitality and marketing sites — live demos, not mockups.
+</details>
 
-| Site | Live |
-|---|---|
-| Capella Goa | [capella-goa.vercel.app](https://capella-goa.vercel.app/) |
-| Botanique Goa | [botanique-goa.vercel.app](https://botanique-goa.vercel.app/) |
-| Enchanted Ojai | [enchanted-ojai.vercel.app](https://enchanted-ojai.vercel.app/) |
-| Artios Goa | [artios-goa.vercel.app](https://artios-goa.vercel.app/) |
-| Riverview Villa Goa | [riverview-villa-goa.vercel.app](https://riverview-villa-goa.vercel.app/) |
-| Lar Amorosa | [lar-amorosa.vercel.app](https://lar-amorosa.vercel.app/) |
-| Winery House Santorini | [wineryhouse-santorini.vercel.app](https://wineryhouse-santorini.vercel.app/) |
-| Quinta Beldroegas | [quinta-beldroegas.vercel.app](https://quinta-beldroegas.vercel.app/) |
-| Eternal Stays | [eternal-stays.vercel.app](https://eternal-stays.vercel.app/) |
+## Selected UI work
 
-Full list + context → **[ui-showcase](https://github.com/smg99/ui-showcase)** · **[portfolio / websites](https://smg99.vercel.app/websites.html)**
+Hospitality and marketing interface demos.
 
----
-
-## Selected public projects
-
-<!-- PUBLIC_PROJECTS_START -->
-Frontend performance tools and experiments.
-
-| Project | What it demonstrates |
+| Site | Live demo |
 | --- | --- |
-| [frontend-performance-lab](https://github.com/smg99/frontend-performance-lab) | Frontend performance tooling with static analysis, interactive experiments, and an MCP server. |
+| Capella Goa | [View demo](https://capella-goa.vercel.app/) |
+| Botanique Goa | [View demo](https://botanique-goa.vercel.app/) |
+| Enchanted Ojai | [View demo](https://enchanted-ojai.vercel.app/) |
 
-[Browse all public repositories](https://github.com/smg99?tab=repositories&type=source)
-<!-- PUBLIC_PROJECTS_END -->
+[View all UI work](https://smg99.vercel.app/websites.html)
 
----
+## Frontend Performance Lab
 
-## What I care about
+[frontend-performance-lab](https://github.com/smg99/frontend-performance-lab) provides static analysis, interactive performance experiments, and an MCP server for frontend workflows.
 
-**Frontend Architecture** · **Design Engineering** · **Motion & Interaction** · **TypeScript** · **React / Vue / Nuxt** · **Design Systems** · **Performance** · **AI-assisted delivery**
+[Browse public repositories](https://github.com/smg99?tab=repositories&type=source)
 
-### Bias
+## How I work
 
-- **UX is product behavior** — motion, feedback, and clarity are not decoration.
-- **Small before large** — prove the interface before building the cathedral.
-- **Useful before impressive** — fancy is welcome; useless is not.
-- **Public by default** — share the work clients can actually click.
+I focus on accessible interfaces, predictable interactions, and frontend performance. I use small, testable changes and regression tests to make behavior easier to maintain.
 
----
+For project enquiries or engineering conversations, [contact me on X](https://x.com/thecalmengineer).
 
-<div align="center">
-
-### Ship interfaces people enjoy. Stay calm. Ship again.
-
-</div>

@@ -1,86 +1,51 @@
-name: Update profile projects
+name: Update merged contributions
 
 on:
   schedule:
-    - cron: "17 4 * * *"
+    # 09:47 Asia/Kolkata
+    - cron: '17 4 * * *'
   workflow_dispatch:
   push:
     branches: [main]
+    paths:
+      - README.md
+      - scripts/**
+      - test/**
+      - .github/workflows/update-readme.yml
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-contributions
+  cancel-in-progress: false
+
 jobs:
   update-profile:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Checkout profile repo
-        uses: actions/checkout@v4
-
-      - name: Update public projects table
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Test contribution updater
+        run: node --test test/update-contributions.test.cjs
+      - name: Refresh merged contributions
         uses: actions/github-script@v7
         with:
           script: |
-            const owner = context.repo.owner;
-            const profileRepo = context.repo.repo;
-            const markerStart = '<!-- PUBLIC_PROJECTS_START -->';
-            const markerEnd = '<!-- PUBLIC_PROJECTS_END -->';
-
-            // Keep the profile focused on selected frontend projects.
-            const selected = [
-              ['frontend-performance-lab', 'Frontend performance tooling with static analysis, interactive experiments, and an MCP server.'],
-            ];
-
-            const repos = await github.paginate(github.rest.repos.listForUser, {
-              username: owner,
-              type: 'owner',
-              per_page: 100
-            });
-
-            const eligible = new Map(repos.filter(repo =>
-              repo.private === false &&
-              repo.fork === false &&
-              repo.archived === false
-            ).map(repo => [repo.name, repo]));
-
-            const rows = selected.flatMap(([name, description]) => {
-              const repo = eligible.get(name);
-              if (!repo) {
-                core.warning(`Skipping unavailable public project: ${name}`);
-                return [];
-              }
-              return [`| [${name}](${repo.html_url}) | ${description} |`];
-            });
-
-            const generated = [
-              markerStart,
-              'Frontend performance tools and experiments.',
-              '',
-              '| Project | What it demonstrates |',
-              '| --- | --- |',
-              ...rows,
-              '',
-              '[Browse all public repositories](https://github.com/smg99?tab=repositories&type=source)',
-              markerEnd
-            ].join('\n');
-
-            const fs = require('fs');
-            const path = 'README.md';
-            let readme = fs.readFileSync(path, 'utf8');
-            const regex = new RegExp(`${markerStart}[\\s\\S]*?${markerEnd}`);
-
-            if (!regex.test(readme)) {
-              core.setFailed(`Could not find ${markerStart} / ${markerEnd} markers in README.md`);
-              return;
-            }
-
-            const updated = readme.replace(regex, generated);
-            fs.writeFileSync(path, updated);
-
-      - name: Commit changes
+            const update = require('./scripts/update-contributions.cjs');
+            const entries = await update({ github, owner: context.repo.owner });
+            await core.summary.addHeading('Merged contributions').addRaw(`Tracked ${entries.length} public merged PRs.`).write();
+      - name: Publish changes when needed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || git commit -m "chore: update public projects"
-          git push
+          git add README.md CONTRIBUTIONS.md
+          if git diff --cached --quiet; then
+            echo "Contribution history is current."
+          else
+            git commit -m "docs: refresh merged contribution history"
+            git push
+          fi
