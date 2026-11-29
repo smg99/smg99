@@ -29,8 +29,6 @@ jobs:
             // Keep the profile focused on selected frontend projects.
             const selected = [
               ['frontend-performance-lab', 'Frontend performance tooling with static analysis, interactive experiments, and an MCP server.'],
-              ['bhavnagar-3d-digital', 'Interactive city digital twin built with React, TypeScript, and Three.js, with planning tools and traffic and flood simulations.'],
-              ['vue-detect-browser', 'Reusable Vue 3 plugin for detecting browser name, version, and user agent.']
             ];
 
             const repos = await github.paginate(github.rest.repos.listForUser, {
@@ -56,7 +54,7 @@ jobs:
 
             const generated = [
               markerStart,
-              'Selected original projects focused on frontend performance, interactive applications, and reusable tooling.',
+              'Frontend performance tools and experiments.',
               '',
               '| Project | What it demonstrates |',
               '| --- | --- |',
