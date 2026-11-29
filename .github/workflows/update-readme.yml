@@ -26,66 +26,43 @@ jobs:
             const markerStart = '<!-- PUBLIC_PROJECTS_START -->';
             const markerEnd = '<!-- PUBLIC_PROJECTS_END -->';
 
-            // Empty / claim-only stubs — keep out of the table until they have real content.
-            const exclude = new Set([
-              profileRepo,
-              'ui-genome',
-              'ai-native-engineer-roadmap'
-            ]);
+            // Keep the profile focused on selected frontend projects.
+            const selected = [
+              ['frontend-performance-lab', 'Frontend performance tooling with static analysis, interactive experiments, and an MCP server.'],
+              ['bhavnagar-3d-digital', 'Interactive city digital twin built with React, TypeScript, and Three.js, with planning tools and traffic and flood simulations.'],
+              ['vue-detect-browser', 'Reusable Vue 3 plugin for detecting browser name, version, and user agent.']
+            ];
 
             const repos = await github.paginate(github.rest.repos.listForUser, {
               username: owner,
               type: 'owner',
-              sort: 'pushed',
-              direction: 'desc',
               per_page: 100
             });
 
-            // Exclude forks/archives/stubs. Do not require size>0 — new repos
-            // often report size 0 until GitHub recalculates.
-            const publicRepos = repos.filter(repo =>
+            const eligible = new Map(repos.filter(repo =>
               repo.private === false &&
               repo.fork === false &&
-              repo.archived === false &&
-              !exclude.has(repo.name)
-            );
+              repo.archived === false
+            ).map(repo => [repo.name, repo]));
 
-            const rows = [];
-
-            for (const repo of publicRepos) {
-              let lastUpdated = repo.pushed_at;
-              let description = repo.description || '';
-
-              try {
-                const latest = await github.rest.repos.listCommits({
-                  owner,
-                  repo: repo.name,
-                  per_page: 1
-                });
-
-                if (latest.data.length) {
-                  lastUpdated = latest.data[0].commit.committer?.date ||
-                                latest.data[0].commit.author?.date ||
-                                lastUpdated;
-                }
-              } catch (error) {
-                core.warning(`Could not fetch latest commit for ${repo.full_name}: ${error.message}`);
+            const rows = selected.flatMap(([name, description]) => {
+              const repo = eligible.get(name);
+              if (!repo) {
+                core.warning(`Skipping unavailable public project: ${name}`);
+                return [];
               }
-
-              const date = lastUpdated
-                ? new Date(lastUpdated).toISOString().slice(0, 10)
-                : '—';
-
-              rows.push(`| [${repo.name}](${repo.html_url}) | ${description.replace(/\|/g, '\\|')} | ${date} |`);
-            }
+              return [`| [${name}](${repo.html_url}) | ${description} |`];
+            });
 
             const generated = [
               markerStart,
-              'This table lists **original, non-fork** public repositories. Forks and empty stubs are excluded.',
+              'Selected original projects focused on frontend performance, interactive applications, and reusable tooling.',
               '',
-              '| Project | Description | Last updated |',
-              '|---|---|---|',
+              '| Project | What it demonstrates |',
+              '| --- | --- |',
               ...rows,
+              '',
+              '[Browse all public repositories](https://github.com/smg99?tab=repositories&type=source)',
               markerEnd
             ].join('\n');
 
