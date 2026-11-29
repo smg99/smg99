@@ -52,13 +52,11 @@ Full list + context → **[ui-showcase](https://github.com/smg99/ui-showcase)** 
 ## Selected public projects
 
 <!-- PUBLIC_PROJECTS_START -->
-Selected original projects focused on frontend performance, interactive applications, and reusable tooling.
+Frontend performance tools and experiments.
 
 | Project | What it demonstrates |
 | --- | --- |
 | [frontend-performance-lab](https://github.com/smg99/frontend-performance-lab) | Frontend performance tooling with static analysis, interactive experiments, and an MCP server. |
-| [bhavnagar-3d-digital](https://github.com/smg99/bhavnagar-3d-digital) | Interactive city digital twin built with React, TypeScript, and Three.js, with planning tools and traffic and flood simulations. |
-| [vue-detect-browser](https://github.com/smg99/vue-detect-browser) | Reusable Vue 3 plugin for detecting browser name, version, and user agent. |
 
 [Browse all public repositories](https://github.com/smg99?tab=repositories&type=source)
 <!-- PUBLIC_PROJECTS_END -->
