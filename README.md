@@ -4,9 +4,9 @@
 
 **Frontend Architect & Design Engineer**
 
-I build interfaces and frontend tools with React, Vue, and TypeScript. My merged open source contributions include TypeScript compiler fixes, React documentation, and Storybook tooling.
+I help product teams build interfaces, improve frontend performance, and develop reusable UI systems with React, Vue, and TypeScript. My merged open source contributions include TypeScript compiler fixes, React documentation, and Storybook tooling.
 
-[Portfolio](https://smg99.vercel.app/) · [Contributions](CONTRIBUTIONS.md) · [Contact on X](https://x.com/thecalmengineer)
+[Portfolio](https://smg99.vercel.app/) · [Contributions](CONTRIBUTIONS.md) · [Email](mailto:sumitg3767@gmail.com)
 
 ## Open source contributions
 
@@ -63,5 +63,5 @@ Hospitality and marketing interface demos.
 
 I focus on accessible interfaces, predictable interactions, and frontend performance. I use small, testable changes and regression tests to make behavior easier to maintain.
 
-For project enquiries or engineering conversations, [contact me on X](https://x.com/thecalmengineer).
+For project enquiries or engineering conversations, [email me](mailto:sumitg3767@gmail.com). You can also find me on [X](https://x.com/thecalmengineer).
 
