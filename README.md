@@ -49,7 +49,7 @@ Full list + context → **[ui-showcase](https://github.com/smg99/ui-showcase)** 
 
 ---
 
-## Public projects (original work only)
+## Selected public projects
 
 <!-- PUBLIC_PROJECTS_START -->
 Selected original projects focused on frontend performance, interactive applications, and reusable tooling.
