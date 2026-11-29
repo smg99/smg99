@@ -49,19 +49,6 @@ Full list + context → **[ui-showcase](https://github.com/smg99/ui-showcase)** 
 
 ---
 
-## Featured engineering
-
-| Project | What it is |
-|---|---|
-| [frontend-performance-lab](https://github.com/smg99/frontend-performance-lab) | Frontend performance platform — static analysis, Browser API graph, MCP, recipes |
-| [smg99.github.io](https://github.com/smg99/smg99.github.io) | Portfolio site (also on [smg99.vercel.app](https://smg99.vercel.app/)) |
-| [bhavnagar-3d-digital](https://github.com/smg99/bhavnagar-3d-digital) | Interactive 3D city digital twin (TypeScript / Vite) |
-| [hansaa](https://github.com/smg99/hansaa) | Vue product UI for Hansaa Fair |
-| [ticket-flow](https://github.com/smg99/ticket-flow) | Disciplined Cursor agent workflow: issue → branch → PR |
-| [engineering-ai-playbook](https://github.com/smg99/engineering-ai-playbook) | Tool-agnostic AI-assisted SDLC prompts |
-
----
-
 ## Public projects (original work only)
 
 <!-- PUBLIC_PROJECTS_START -->
