@@ -1,0 +1,6 @@
+<svg width="900" height="100" viewBox="0 0 900 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Calm Engineer. Frontend engineering and open source.">
+  <rect width="900" height="100" rx="16" fill="#10141c"/>
+  <path d="M28 24v52" stroke="#67e8f9" stroke-width="3"/>
+  <text x="48" y="43" fill="#f4f4f5" font-family="Arial, sans-serif" font-size="23" font-weight="700">The Calm Engineer</text>
+  <text x="48" y="70" fill="#b6c1d1" font-family="Arial, sans-serif" font-size="16">Frontend engineering · Open source · React · Vue · TypeScript</text>
+</svg>
