@@ -41,6 +41,14 @@ Selected merged contributions to the tools I work with.
 
 </details>
 
+## Engineering case studies
+
+**[Frontend Performance Lab: performance analysis in developer workflows](case-studies/frontend-performance-lab.md)**  
+Shared analysis across a web interface, CLI, and MCP integration, with a concrete example of layout-thrashing detection and its regression tests.
+
+**[TypeScript: fixing an enum-evaluation compiler crash](case-studies/typescript-enum-crash.md)**  
+A merged compiler fix showing how I trace a failure, apply an existing invariant, and verify the regression.
+
 ## Selected UI work
 
 Hospitality and marketing interface demos.
@@ -52,10 +60,6 @@ Hospitality and marketing interface demos.
 | Enchanted Ojai | [View demo](https://enchanted-ojai.vercel.app/) |
 
 [View all UI work](https://smg99.vercel.app/websites.html)
-
-## Frontend Performance Lab
-
-[frontend-performance-lab](https://github.com/smg99/frontend-performance-lab) provides static analysis, interactive performance experiments, and an MCP server for frontend workflows.
 
 [Browse public repositories](https://github.com/smg99?tab=repositories&type=source)
 
