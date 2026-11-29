@@ -14,6 +14,21 @@ I design and ship **production UI** — hospitality & marketing sites, product i
 
 ---
 
+## Open source contributions
+
+My merged contributions include compiler fixes, React documentation, component tooling, and JavaScript template runtime improvements.
+
+| Project | Contribution | Merged PRs |
+| --- | --- | --- |
+| **TypeScript** | Fixed a compiler crash when a namespace and enum share a name. | [#64743](https://github.com/microsoft/TypeScript/pull/64743) |
+| **React documentation** | Added the `requestFormReset` API reference and clarified ref callback cleanup behavior. | [#8576](https://github.com/reactjs/react.dev/pull/8576), [#8579](https://github.com/reactjs/react.dev/pull/8579) |
+| **Storybook** | Fixed nested React `act()` wrappers and preserved TypeScript JSDoc tags in component manifests. | [#36754](https://github.com/storybookjs/storybook/pull/36754), [#36857](https://github.com/storybookjs/storybook/pull/36857) |
+| **Hugging Face JavaScript** | Enabled Jinja string iteration by Unicode code point, including emoji. | [#2910](https://github.com/huggingface/huggingface.js/pull/2910) |
+
+[Browse my merged contributions to external repositories](https://github.com/search?q=is%3Apr+is%3Amerged+author%3Asmg99+-user%3Asmg99&type=pullrequests)
+
+---
+
 ## UI clients can click
 
 Hospitality and marketing sites — live demos, not mockups.
