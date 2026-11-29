@@ -6,7 +6,7 @@
 
 I help product teams build interfaces, improve frontend performance, and develop reusable UI systems with React, Vue, and TypeScript. My merged open source contributions include TypeScript compiler fixes, React documentation, and Storybook tooling.
 
-[Portfolio](https://smg99.vercel.app/) · [Contributions](CONTRIBUTIONS.md) · [Email](mailto:sumitg3767@gmail.com)
+[Portfolio](https://smg99.vercel.app/) · [Contributions](CONTRIBUTIONS.md) · [LinkedIn](https://www.linkedin.com/in/sumitgajjar/) · [Email](mailto:sumitg3767@gmail.com)
 
 ## Open source contributions
 
