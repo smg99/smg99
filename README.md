@@ -1,23 +1,28 @@
-<img src="assets/profile-frontend.svg" alt="The Calm Engineer. Frontend engineering and open source." width="900" />
+<img src="assets/profile-frontend.svg" alt="The Calm Engineer — Software, AI & UI/UX Architecture" width="900" />
 
 # Sumit G
 
-**Frontend Architect & Design Engineer**
+**Software & AI Systems Architect · UI/UX Design Engineer · Claude Certified Architect – Foundations (CCA-F)**
 
-I help product teams build interfaces, improve frontend performance, and develop reusable UI systems with React, Vue, and TypeScript. My merged open source contributions include TypeScript compiler fixes, React documentation, and Storybook tooling.
+Bhavnagar, Gujarat, India–based Software & AI Systems Architect and UI/UX Design Engineer with 14+ years of enterprise architecture experience. An Anthropic [Claude Certified Architect – Foundations (CCA-F)](https://www.credly.com/badges/1c6575a9-ddf5-4c5c-a91a-15d0860c8fa0/public_url), I build production agentic workflows, Model Context Protocol (MCP) developer tools, and high-performance design systems across React, Angular, Vue, and TypeScript — with merged open-source contributions to TypeScript, React, Storybook, and Hugging Face.
 
-[Portfolio](https://smg99.vercel.app/) · [Contributions](CONTRIBUTIONS.md) · [LinkedIn](https://www.linkedin.com/in/sumitgajjar/) · [Email](mailto:sumitg3767@gmail.com)
+[Website & Guides](https://smg99.github.io/) · [CCA-F Guide](https://smg99.github.io/claude-certified-architect-guide.html) · [UI/UX Playbook](https://smg99.github.io/ui-ux-design-systems-guide.html) · [Contributions](CONTRIBUTIONS.md) · [LinkedIn](https://www.linkedin.com/in/sumitgajjar/) · [Email](mailto:sumitg3767@gmail.com)
+
+## Verified credentials
+
+- **Claude Certified Architect – Foundations (CCA-F)** — Anthropic · [Verify on Credly](https://www.credly.com/badges/1c6575a9-ddf5-4c5c-a91a-15d0860c8fa0/public_url)
+- **Introduction to Agent Skills** — Anthropic Education · [Verify Certificate](https://verify.skilljar.com/c/xfdv27aiahcq)
 
 ## Open source contributions
 
-Selected merged contributions to the tools I work with.
+Selected merged contributions to core frontend, compiler, and AI tooling.
 
 | Project | Contribution | Merged PRs |
 | --- | --- | --- |
 | **TypeScript** | Fixed a compiler crash when a namespace and enum share a name. | [#64743](https://github.com/microsoft/TypeScript/pull/64743) |
 | **React documentation** | Added the `requestFormReset` API reference and clarified ref callback cleanup behavior. | [#8576](https://github.com/reactjs/react.dev/pull/8576), [#8579](https://github.com/reactjs/react.dev/pull/8579) |
 | **Storybook** | Fixed nested React `act()` wrappers and preserved TypeScript JSDoc tags in component manifests. | [#36754](https://github.com/storybookjs/storybook/pull/36754), [#36857](https://github.com/storybookjs/storybook/pull/36857) |
-| **Hugging Face JavaScript** | Enabled Jinja string iteration by Unicode code point, including emoji. | [#2910](https://github.com/huggingface/huggingface.js/pull/2910) |
+| **Hugging Face JavaScript** | Hardened Jinja string iteration by Unicode code point, slice/zero-division guards, and GGUF model selection. | [#2910](https://github.com/huggingface/huggingface.js/pull/2910), [#2909](https://github.com/huggingface/huggingface.js/pull/2909), [#2933](https://github.com/huggingface/huggingface.js/pull/2933) |
 
 <details>
 <summary>Recently merged pull requests (latest 10)</summary>
@@ -41,31 +46,27 @@ Selected merged contributions to the tools I work with.
 
 </details>
 
-## Engineering case studies
+## Published architecture guides
 
-**[Frontend Performance Lab: performance analysis in developer workflows](case-studies/frontend-performance-lab.md)**  
-Shared analysis across a web interface, CLI, and MCP integration, with a concrete example of layout-thrashing detection and its regression tests.
+- **[Claude Certified Architect – Foundations (CCA-F) Practitioner Guide](https://smg99.github.io/claude-certified-architect-guide.html)** — Exam blueprint weights, workflow vs. autonomous agent trade-offs, MCP tool design, and Claude Code hooks.
+- **[UI/UX Engineering & Design Systems Playbook](https://smg99.github.io/ui-ux-design-systems-guide.html)** — 3-tier Figma-to-code design tokens, accessible React/Angular/Vue component APIs, WCAG 2.2 AA, and Core Web Vitals.
+- **[Production MCP & Agentic Workflows Guide](https://smg99.github.io/mcp-agentic-workflows-guide.html)** — Deterministic cores behind stdio MCP servers and human-in-the-loop engineering gates.
+- **[AI & UI/UX Engineering Notes from Bhavnagar, Gujarat](https://smg99.github.io/bhavnagar-engineering-notes.html)** — City-scale 3D digital twin UI architecture and enterprise engineering from Bhavnagar.
 
-**[TypeScript: fixing an enum-evaluation compiler crash](case-studies/typescript-enum-crash.md)**  
-A merged compiler fix showing how I trace a failure, apply an existing invariant, and verify the regression.
+## Featured open-source projects & case studies
 
-## Selected UI work
-
-Hospitality and marketing interface demos.
-
-| Site | Live demo |
+| Project | Focus |
 | --- | --- |
-| Capella Goa | [View demo](https://capella-goa.vercel.app/) |
-| Botanique Goa | [View demo](https://botanique-goa.vercel.app/) |
-| Enchanted Ojai | [View demo](https://enchanted-ojai.vercel.app/) |
+| **[Frontend Performance Lab](https://smg99.github.io/frontend-performance-lab/)** | AST-powered frontend performance analyzer, Browser API knowledge graph, and stdio MCP server ([case study](case-studies/frontend-performance-lab.md)). |
+| **[Ticket Flow](https://smg99.github.io/ticket-flow/)** | Structured issue-to-PR execution workflow with path-scoped staging and human confirmation gates. |
+| **[AI-Assisted SDLC Playbook](https://smg99.github.io/engineering-ai-playbook/)** | Open, tool-agnostic lifecycle prompts from requirements to verified release. |
+| **[Bhavnagar 3D Digital Twin](https://github.com/smg99/bhavnagar-3d-digital)** | Interactive browser-based 3D digital twin of Bhavnagar, Gujarat with traffic and flood simulations. |
+| **[TypeScript enum-crash case study](case-studies/typescript-enum-crash.md)** | Tracing a compiler crash invariant and verifying the regression upstream. |
 
-[View all UI work](https://smg99.vercel.app/websites.html)
+[Browse all public repositories](https://github.com/smg99?tab=repositories&type=source)
 
-[Browse public repositories](https://github.com/smg99?tab=repositories&type=source)
+## Engineering principles
 
-## How I work
+I focus on deterministic guardrails, accessible interfaces, predictable interactions, and measurable frontend performance — backed by small, testable changes and regression tests.
 
-I focus on accessible interfaces, predictable interactions, and frontend performance. I use small, testable changes and regression tests to make behavior easier to maintain.
-
-For project enquiries or engineering conversations, [email me](mailto:sumitg3767@gmail.com). You can also find me on [X](https://x.com/thecalmengineer).
-
+For technical discussions, speaking invitations, or open-source collaboration, [email me](mailto:sumitg3767@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/sumitgajjar/) and [X](https://x.com/thecalmengineer).
