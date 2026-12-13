@@ -6,7 +6,7 @@
 
 Bhavnagar, Gujarat, India–based Software & AI Systems Architect and UI/UX Design Engineer with 14+ years of enterprise architecture experience. An Anthropic [Claude Certified Architect – Foundations (CCA-F)](https://www.credly.com/badges/1c6575a9-ddf5-4c5c-a91a-15d0860c8fa0/public_url), I build production agentic workflows, Model Context Protocol (MCP) developer tools, and high-performance design systems across React, Angular, Vue, and TypeScript — with merged open-source contributions to TypeScript, React, Storybook, and Hugging Face.
 
-[Website & Guides](https://smg99.github.io/) · [CCA-F Guide](https://smg99.github.io/claude-certified-architect-guide.html) · [UI/UX Playbook](https://smg99.github.io/ui-ux-design-systems-guide.html) · [Contributions](CONTRIBUTIONS.md) · [LinkedIn](https://www.linkedin.com/in/sumitgajjar/) · [Email](mailto:sumitg3767@gmail.com)
+[Website & Guides](https://smg99.github.io/) · [CCA-F Guide](https://smg99.github.io/claude-certified-architect-guide.html) · [CCA-F Quiz](https://smg99.github.io/cca-f-practice-quiz.html) · [MCP Calculator](https://smg99.github.io/mcp-token-calculator.html) · [UI/UX Playbook](https://smg99.github.io/ui-ux-design-systems-guide.html) · [LinkedIn](https://www.linkedin.com/in/sumitgajjar/) · [Email](mailto:sumitg3767@gmail.com)
 
 ## Verified credentials
 
