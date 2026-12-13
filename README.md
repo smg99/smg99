@@ -51,7 +51,7 @@ Selected merged contributions to core frontend, compiler, and AI tooling.
 - **[Claude Certified Architect – Foundations (CCA-F) Practitioner Guide](https://smg99.github.io/claude-certified-architect-guide.html)** — Exam blueprint weights, workflow vs. autonomous agent trade-offs, MCP tool design, and Claude Code hooks.
 - **[UI/UX Engineering & Design Systems Playbook](https://smg99.github.io/ui-ux-design-systems-guide.html)** — 3-tier Figma-to-code design tokens, accessible React/Angular/Vue component APIs, WCAG 2.2 AA, and Core Web Vitals.
 - **[Production MCP & Agentic Workflows Guide](https://smg99.github.io/mcp-agentic-workflows-guide.html)** — Deterministic cores behind stdio MCP servers and human-in-the-loop engineering gates.
-- **[AI & UI/UX Engineering Notes from Bhavnagar, Gujarat](https://smg99.github.io/bhavnagar-engineering-notes.html)** — City-scale 3D digital twin UI architecture and enterprise engineering from Bhavnagar.
+- **[AI & UI/UX Engineering Notes from Bhavnagar, Gujarat](https://smg99.github.io/bhavnagar-engineering-notes.html)** — Enterprise AI systems, UI/UX engineering, and upstream open-source contributions from Bhavnagar.
 
 ## Featured open-source projects & case studies
 
@@ -60,7 +60,7 @@ Selected merged contributions to core frontend, compiler, and AI tooling.
 | **[Frontend Performance Lab](https://smg99.github.io/frontend-performance-lab/)** | AST-powered frontend performance analyzer, Browser API knowledge graph, and stdio MCP server ([case study](case-studies/frontend-performance-lab.md)). |
 | **[Ticket Flow](https://smg99.github.io/ticket-flow/)** | Structured issue-to-PR execution workflow with path-scoped staging and human confirmation gates. |
 | **[AI-Assisted SDLC Playbook](https://smg99.github.io/engineering-ai-playbook/)** | Open, tool-agnostic lifecycle prompts from requirements to verified release. |
-| **[Bhavnagar 3D Digital Twin](https://github.com/smg99/bhavnagar-3d-digital)** | Interactive browser-based 3D digital twin of Bhavnagar, Gujarat with traffic and flood simulations. |
+| **[FDE Lab](https://github.com/smg99/fde-lab)** | Open-source Forward Deployed Engineering lab for deterministic AI tools. |
 | **[TypeScript enum-crash case study](case-studies/typescript-enum-crash.md)** | Tracing a compiler crash invariant and verifying the regression upstream. |
 
 [Browse all public repositories](https://github.com/smg99?tab=repositories&type=source)
